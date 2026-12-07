@@ -1,39 +1,39 @@
 {
-  "updated": "2026-11-30T14:58:14.622Z",
+  "updated": "2026-12-07T14:47:52.914Z",
   "reports": [
     {
       "topic": "shorts retention hook",
-      "at": "2026-11-30T14:57:58.000Z",
+      "at": "2026-12-07T14:47:34.000Z",
       "file": "shorts-retention-hook.json",
       "lane": "api",
       "order": "relevance",
       "status": "ok",
       "count": 30,
       "verdict": "NO",
-      "score": 50.6,
+      "score": 42.2,
       "reason": "the numbers do not support a day of production",
       "next_probe": "find the 3 videos that own it and reverse-engineer them (yt-intel reverse <id>) before deciding",
       "parts": {
-        "demand": 46,
-        "winnability": 36.62857142857143,
-        "mechanism": 75,
+        "demand": 35.6,
+        "winnability": 43.900000000000006,
+        "mechanism": 50,
         "fit": null,
         "timing": null
       },
       "strongest_against": [
-        "a few videos already own this topic (winnability 37)"
+        "a few videos already own this topic (winnability 44)"
       ],
       "saturation": {
         "videos": 30,
-        "top3_share": 0.708,
-        "winner_ratio": 1649,
-        "fresh_share_30d": 0.17,
-        "median_views": 1042,
-        "reading": "concentrated — a few videos own the topic, a new entrant must out-execute them"
+        "top3_share": 0.601,
+        "winner_ratio": 78.7,
+        "fresh_share_30d": 0.14,
+        "median_views": 47528,
+        "reading": "distributed — no single video owns it, entry is feasible"
       },
       "confidence": 0.75,
-      "mechanism": 75,
-      "vph_median": 2
+      "mechanism": 50,
+      "vph_median": 6
     },
     {
       "topic": "ai video editing",
@@ -210,116 +210,45 @@
   ],
   "comments": [
     {
-      "video": "qqu_vl2As9U",
-      "file": "comments-qqu_vl2As9U.json",
-      "n": 22,
-      "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:58:00.448Z",
-      "asks": [],
-      "objections": [],
-      "wants": [],
-      "top_liked": [
-        {
-          "likes": 5,
-          "text": "Things I've learned so far on YouTube:\n1. Post fast, don't overthink\n2. First 50 videos = practice\n3. Title + thumbnail do matter\n4. Be cons"
-        },
-        {
-          "likes": 1,
-          "text": "Amazing video ❤"
-        }
-      ]
-    },
-    {
-      "video": "yq6RcvtWKas",
-      "file": "comments-yq6RcvtWKas.json",
+      "video": "cKTU4fcttZ0",
+      "file": "comments-cKTU4fcttZ0.json",
       "n": 100,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:58:00.144Z",
+      "at": "2026-12-07T14:47:39.056Z",
       "asks": [],
-      "objections": [],
-      "wants": [],
-      "top_liked": [
-        {
-          "likes": 210,
-          "text": "Acha video banaya hai , Lage raho"
-        },
-        {
-          "likes": 199,
-          "text": "Bro was a criminal in previous life😂😂"
-        }
-      ]
-    },
-    {
-      "video": "rE_GtK1MPlc",
-      "file": "comments-rE_GtK1MPlc.json",
-      "n": 100,
-      "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:59.644Z",
-      "asks": [],
-      "objections": [],
-      "wants": [],
-      "top_liked": [
-        {
-          "likes": 44,
-          "text": "Apke tricks use karke bhi faida nahi hua😢😢"
-        },
-        {
-          "likes": 21,
-          "text": "भाई मुझे भी टेक्निकल ज्ञान वाले videos बनाने है तो मैंने लोगो और नाम तो सोच लिया पर अब content और video editing कैसे और कहाँ से start करु मु"
-        }
-      ]
-    },
-    {
-      "video": "mfvdXlE46ts",
-      "file": "comments-mfvdXlE46ts.json",
-      "n": 30,
-      "reading": "the audience is asking for more: asked for a sibling topic (3%)",
-      "at": "2026-11-30T14:57:26.462Z",
-      "asks": [
-        {
-          "label": "asked for a sibling topic",
-          "n": 1,
-          "share": 0.033
-        }
-      ],
-      "objections": [],
-      "wants": [],
-      "top_liked": [
-        {
-          "likes": 172,
-          "text": "Bro taught us good hool but he himself didn't used it. Respect bro."
-        },
-        {
-          "likes": 28,
-          "text": "Another hook is \"Do you know...\""
-        }
-      ]
-    },
-    {
-      "video": "pdLEHfkwgV8",
-      "file": "comments-pdLEHfkwgV8.json",
-      "n": 99,
-      "reading": "the loudest objection is objected to cost (3%) — fix that in the remake",
-      "at": "2026-11-30T14:57:26.462Z",
-      "asks": [
-        {
-          "label": "asked for a sequel",
-          "n": 2,
-          "share": 0.02
-        },
-        {
-          "label": "asked for a sibling topic",
-          "n": 2,
-          "share": 0.02
-        }
-      ],
       "objections": [
         {
-          "label": "objected to cost",
-          "n": 3,
-          "share": 0.03
+          "label": "said it did not work",
+          "n": 1,
+          "share": 0.01
         }
       ],
+      "wants": [
+        {
+          "label": "wants to buy time/teaching",
+          "n": 1,
+          "share": 0.01
+        }
+      ],
+      "top_liked": [
+        {
+          "likes": 1137,
+          "text": "Videos like this are why you have grown so quickly. That no BS type of teaching. It's rare here on YouTube and it's appreciated."
+        },
+        {
+          "likes": 1067,
+          "text": "Anyone else here obsessed with SMM KPM, its like discovering a treasure chest with followers and likes"
+        }
+      ]
+    },
+    {
+      "video": "u7f8b6FJq7w",
+      "file": "comments-u7f8b6FJq7w.json",
+      "n": 100,
+      "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
+      "at": "2026-12-07T14:47:38.647Z",
+      "asks": [],
+      "objections": [],
       "wants": [
         {
           "label": "wants the asset",
@@ -329,94 +258,25 @@
       ],
       "top_liked": [
         {
-          "likes": 2249,
-          "text": "Never thought in my life would be learning video editing from messi"
+          "likes": 130,
+          "text": "স্যার আপনার ভিডিও গুলো খুব সহজে ভালোভাবে বুঝতে পারি  এবং তা থেকে কিছু শিখতেও পারি ।   ❤❤❤❤❤❤❤❤"
         },
         {
-          "likes": 1161,
-          "text": "\"You're still here, aren't you?\"- DAMN. Got me"
+          "likes": 66,
+          "text": "খুবই চমৎকার ও সময়োপযোগী মূল্যবান একটা কনটেন্ট ভিডিও ভাই, অনেক অনেক ধন্যবাদ আপনাকে ।"
         }
       ]
     },
     {
-      "video": "xJhbirj2tnw",
-      "file": "comments-xJhbirj2tnw.json",
+      "video": "dOfLJmSI-Oo",
+      "file": "comments-dOfLJmSI-Oo.json",
       "n": 100,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.462Z",
+      "at": "2026-12-07T14:47:38.224Z",
       "asks": [],
       "objections": [
         {
-          "label": "objected to pacing/clarity",
-          "n": 1,
-          "share": 0.01
-        }
-      ],
-      "wants": [],
-      "top_liked": [
-        {
-          "likes": 7666,
-          "text": "Dosto, 1 LIKE👍aur 1 Subscriibe🔔karke aap Apne Questions Pucho!!!👇\nNiche Comment Karo✍ I'll check it, Correct it and Tell you How to go Vi"
-        },
-        {
-          "likes": 5979,
-          "text": "आज पहली बार पता चला कि comment पर 2 बार क्लिक करने से Like होता है...😂"
-        }
-      ]
-    },
-    {
-      "video": "xwNRyKItpOk",
-      "file": "comments-xwNRyKItpOk.json",
-      "n": 100,
-      "reading": "wants to buy time/teaching (5%) is the conversion surface",
-      "at": "2026-11-30T14:57:26.462Z",
-      "asks": [
-        {
-          "label": "asked for a sequel",
-          "n": 1,
-          "share": 0.01
-        }
-      ],
-      "objections": [],
-      "wants": [
-        {
-          "label": "wants to buy time/teaching",
-          "n": 5,
-          "share": 0.05
-        }
-      ],
-      "top_liked": [
-        {
-          "likes": 3103,
-          "text": "Awesome content and I wish I have watched this before starting my channel. But at the end of the day the most important thing is how popular"
-        },
-        {
-          "likes": 2321,
-          "text": "To the person reading this, I pray you become a successful youtuber"
-        }
-      ]
-    },
-    {
-      "video": "zxFZE_-w54Y",
-      "file": "comments-zxFZE_-w54Y.json",
-      "n": 100,
-      "reading": "the audience is asking for more: asked for a sibling topic (3%)",
-      "at": "2026-11-30T14:57:26.462Z",
-      "asks": [
-        {
-          "label": "asked for a sibling topic",
-          "n": 3,
-          "share": 0.03
-        }
-      ],
-      "objections": [
-        {
           "label": "objected to cost",
-          "n": 2,
-          "share": 0.02
-        },
-        {
-          "label": "said it did not work",
           "n": 1,
           "share": 0.01
         }
@@ -424,12 +284,12 @@
       "wants": [],
       "top_liked": [
         {
-          "likes": 66,
-          "text": "I just started posting videos a few weeks ago, and when someone liked, subscribed, and left a comment, I nearly cried. It wasn't perfect, bu"
+          "likes": 4272,
+          "text": "My wife calls me a 5 inch prodigy too! 😂"
         },
         {
-          "likes": 54,
-          "text": "You can see in this guy's eyes he knows what he's talking about"
+          "likes": 2335,
+          "text": "Telling the wife is sacrilege in the gun community."
         }
       ]
     },
@@ -438,7 +298,7 @@
       "file": "comments-0d5GoN0P5zM.json",
       "n": 100,
       "reading": "wants the asset (5%) is the conversion surface",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [],
       "objections": [
         {
@@ -470,7 +330,7 @@
       "file": "comments-4q9kjy_DWzk.json",
       "n": 100,
       "reading": "wants to buy time/teaching (4%) is the conversion surface",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [
         {
           "label": "asked for a sibling topic",
@@ -513,7 +373,7 @@
       "file": "comments-5tOADMwGeBI.json",
       "n": 100,
       "reading": "wants to buy time/teaching (11%) is the conversion surface",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [
         {
           "label": "asked for a sequel",
@@ -551,7 +411,7 @@
       "file": "comments-6e9umHopEI0.json",
       "n": 63,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [],
       "objections": [
         {
@@ -577,7 +437,7 @@
       "file": "comments-954L0eVIdaE.json",
       "n": 100,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [
         {
           "label": "asked for a sibling topic",
@@ -620,7 +480,7 @@
       "file": "comments-As7abwNhG7Y.json",
       "n": 100,
       "reading": "wants to buy time/teaching (8%) is the conversion surface",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [
         {
           "label": "asked for a sibling topic",
@@ -652,7 +512,7 @@
       "file": "comments-BLKhZBNCnYc.json",
       "n": 100,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [
         {
           "label": "asked for a sibling topic",
@@ -678,7 +538,7 @@
       "file": "comments-Bbjv9-00tv0.json",
       "n": 100,
       "reading": "the loudest objection is objected to cost (3%) — fix that in the remake; wants to buy time/teaching (10%) is the conversion surface",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [],
       "objections": [
         {
@@ -720,7 +580,7 @@
       "file": "comments-C4cYO8viGO0.json",
       "n": 40,
       "reading": "the audience is asking for more: asked for a sibling topic (2%); the loudest objection is objected to cost (5%) — fix that in the remake; wants the asset (2%) is the conversion surface",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [
         {
           "label": "asked for a sibling topic",
@@ -763,7 +623,7 @@
       "file": "comments-CV-k6rPJvJY.json",
       "n": 100,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [
         {
           "label": "asked for a sibling topic",
@@ -795,7 +655,7 @@
       "file": "comments-DHjR3HpA0PI.json",
       "n": 32,
       "reading": "the loudest objection is said it did not work (6%) — fix that in the remake; wants to buy time/teaching (6%) is the conversion surface",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [],
       "objections": [
         {
@@ -827,7 +687,7 @@
       "file": "comments-FWE3fu_0Sfc.json",
       "n": 80,
       "reading": "wants to buy time/teaching (2%) is the conversion surface",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [
         {
           "label": "asked for a sequel",
@@ -875,7 +735,7 @@
       "file": "comments-G_YN-Z5uaNk.json",
       "n": 100,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [],
       "objections": [],
       "wants": [
@@ -901,7 +761,7 @@
       "file": "comments-IPW-MF8Kp0I.json",
       "n": 100,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [],
       "objections": [],
       "wants": [
@@ -927,7 +787,7 @@
       "file": "comments-J-suhuECjBw.json",
       "n": 100,
       "reading": "wants to buy time/teaching (4%) is the conversion surface",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [],
       "objections": [],
       "wants": [
@@ -958,7 +818,7 @@
       "file": "comments-NAF-v1HEF2g.json",
       "n": 49,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [],
       "objections": [],
       "wants": [
@@ -984,7 +844,7 @@
       "file": "comments-NbxaQUbOys0.json",
       "n": 25,
       "reading": "the audience is asking for more: asked for a sibling topic (4%); the loudest objection is said it did not work (4%) — fix that in the remake; wants to buy time/teaching (8%) is the conversion surface",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [
         {
           "label": "asked for a sibling topic",
@@ -1032,7 +892,7 @@
       "file": "comments-Nl0O9kIUpcI.json",
       "n": 92,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [],
       "objections": [],
       "wants": [
@@ -1058,7 +918,7 @@
       "file": "comments-O0qkkexHqZw.json",
       "n": 100,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [
         {
           "label": "asked for a sibling topic",
@@ -1096,7 +956,7 @@
       "file": "comments-OTLxMmrMyYo.json",
       "n": 100,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [],
       "objections": [
         {
@@ -1128,7 +988,7 @@
       "file": "comments-VjpY2cETzy4.json",
       "n": 100,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [
         {
           "label": "asked for a sequel",
@@ -1165,7 +1025,7 @@
       "file": "comments-WlRt8Ov4kBk.json",
       "n": 100,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [],
       "objections": [],
       "wants": [],
@@ -1185,7 +1045,7 @@
       "file": "comments-Yhl3J1L1yFE.json",
       "n": 100,
       "reading": "wants the asset (6%) is the conversion surface",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [],
       "objections": [
         {
@@ -1217,7 +1077,7 @@
       "file": "comments-bXpF_NHalO4.json",
       "n": 99,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [],
       "objections": [],
       "wants": [],
@@ -1237,7 +1097,7 @@
       "file": "comments-d_csri5M9xw.json",
       "n": 100,
       "reading": "the audience is asking for more: asked for a sibling topic (3%)",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [
         {
           "label": "asked for a sibling topic",
@@ -1280,7 +1140,7 @@
       "file": "comments-eh4k_oGqUKw.json",
       "n": 100,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [
         {
           "label": "asked for a sequel",
@@ -1328,7 +1188,7 @@
       "file": "comments-gsOAPi0enQ0.json",
       "n": 100,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [],
       "objections": [],
       "wants": [
@@ -1354,7 +1214,7 @@
       "file": "comments-i5kVq6IDIaI.json",
       "n": 28,
       "reading": "the audience is asking for more: asked for a sibling topic (4%); the loudest objection is objected to cost (4%) — fix that in the remake; wants the asset (4%) is the conversion surface",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [
         {
           "label": "asked for a sibling topic",
@@ -1397,7 +1257,7 @@
       "file": "comments-m8J7t1JXCLA.json",
       "n": 100,
       "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
-      "at": "2026-11-30T14:57:26.461Z",
+      "at": "2026-12-07T14:47:01.197Z",
       "asks": [
         {
           "label": "asked for a sequel",
@@ -1423,23 +1283,247 @@
           "text": "Really helpful"
         }
       ]
+    },
+    {
+      "video": "mfvdXlE46ts",
+      "file": "comments-mfvdXlE46ts.json",
+      "n": 30,
+      "reading": "the audience is asking for more: asked for a sibling topic (3%)",
+      "at": "2026-12-07T14:47:01.197Z",
+      "asks": [
+        {
+          "label": "asked for a sibling topic",
+          "n": 1,
+          "share": 0.033
+        }
+      ],
+      "objections": [],
+      "wants": [],
+      "top_liked": [
+        {
+          "likes": 172,
+          "text": "Bro taught us good hool but he himself didn't used it. Respect bro."
+        },
+        {
+          "likes": 28,
+          "text": "Another hook is \"Do you know...\""
+        }
+      ]
+    },
+    {
+      "video": "pdLEHfkwgV8",
+      "file": "comments-pdLEHfkwgV8.json",
+      "n": 99,
+      "reading": "the loudest objection is objected to cost (3%) — fix that in the remake",
+      "at": "2026-12-07T14:47:01.197Z",
+      "asks": [
+        {
+          "label": "asked for a sequel",
+          "n": 2,
+          "share": 0.02
+        },
+        {
+          "label": "asked for a sibling topic",
+          "n": 2,
+          "share": 0.02
+        }
+      ],
+      "objections": [
+        {
+          "label": "objected to cost",
+          "n": 3,
+          "share": 0.03
+        }
+      ],
+      "wants": [
+        {
+          "label": "wants the asset",
+          "n": 2,
+          "share": 0.02
+        }
+      ],
+      "top_liked": [
+        {
+          "likes": 2249,
+          "text": "Never thought in my life would be learning video editing from messi"
+        },
+        {
+          "likes": 1161,
+          "text": "\"You're still here, aren't you?\"- DAMN. Got me"
+        }
+      ]
+    },
+    {
+      "video": "qqu_vl2As9U",
+      "file": "comments-qqu_vl2As9U.json",
+      "n": 22,
+      "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
+      "at": "2026-12-07T14:47:01.197Z",
+      "asks": [],
+      "objections": [],
+      "wants": [],
+      "top_liked": [
+        {
+          "likes": 5,
+          "text": "Things I've learned so far on YouTube:\n1. Post fast, don't overthink\n2. First 50 videos = practice\n3. Title + thumbnail do matter\n4. Be cons"
+        },
+        {
+          "likes": 1,
+          "text": "Amazing video ❤"
+        }
+      ]
+    },
+    {
+      "video": "rE_GtK1MPlc",
+      "file": "comments-rE_GtK1MPlc.json",
+      "n": 100,
+      "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
+      "at": "2026-12-07T14:47:01.197Z",
+      "asks": [],
+      "objections": [],
+      "wants": [],
+      "top_liked": [
+        {
+          "likes": 44,
+          "text": "Apke tricks use karke bhi faida nahi hua😢😢"
+        },
+        {
+          "likes": 21,
+          "text": "भाई मुझे भी टेक्निकल ज्ञान वाले videos बनाने है तो मैंने लोगो और नाम तो सोच लिया पर अब content और video editing कैसे और कहाँ से start करु मु"
+        }
+      ]
+    },
+    {
+      "video": "xJhbirj2tnw",
+      "file": "comments-xJhbirj2tnw.json",
+      "n": 100,
+      "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
+      "at": "2026-12-07T14:47:01.197Z",
+      "asks": [],
+      "objections": [
+        {
+          "label": "objected to pacing/clarity",
+          "n": 1,
+          "share": 0.01
+        }
+      ],
+      "wants": [],
+      "top_liked": [
+        {
+          "likes": 7666,
+          "text": "Dosto, 1 LIKE👍aur 1 Subscriibe🔔karke aap Apne Questions Pucho!!!👇\nNiche Comment Karo✍ I'll check it, Correct it and Tell you How to go Vi"
+        },
+        {
+          "likes": 5979,
+          "text": "आज पहली बार पता चला कि comment पर 2 बार क्लिक करने से Like होता है...😂"
+        }
+      ]
+    },
+    {
+      "video": "xwNRyKItpOk",
+      "file": "comments-xwNRyKItpOk.json",
+      "n": 100,
+      "reading": "wants to buy time/teaching (5%) is the conversion surface",
+      "at": "2026-12-07T14:47:01.197Z",
+      "asks": [
+        {
+          "label": "asked for a sequel",
+          "n": 1,
+          "share": 0.01
+        }
+      ],
+      "objections": [],
+      "wants": [
+        {
+          "label": "wants to buy time/teaching",
+          "n": 5,
+          "share": 0.05
+        }
+      ],
+      "top_liked": [
+        {
+          "likes": 3103,
+          "text": "Awesome content and I wish I have watched this before starting my channel. But at the end of the day the most important thing is how popular"
+        },
+        {
+          "likes": 2321,
+          "text": "To the person reading this, I pray you become a successful youtuber"
+        }
+      ]
+    },
+    {
+      "video": "yq6RcvtWKas",
+      "file": "comments-yq6RcvtWKas.json",
+      "n": 100,
+      "reading": "nothing cleared the 2.5% floor — this comment field cannot brief a video. That is a real finding: choose a video whose audience is asking, not one that merely has the most comments",
+      "at": "2026-12-07T14:47:01.197Z",
+      "asks": [],
+      "objections": [],
+      "wants": [],
+      "top_liked": [
+        {
+          "likes": 210,
+          "text": "Acha video banaya hai , Lage raho"
+        },
+        {
+          "likes": 199,
+          "text": "Bro was a criminal in previous life😂😂"
+        }
+      ]
+    },
+    {
+      "video": "zxFZE_-w54Y",
+      "file": "comments-zxFZE_-w54Y.json",
+      "n": 100,
+      "reading": "the audience is asking for more: asked for a sibling topic (3%)",
+      "at": "2026-12-07T14:47:01.197Z",
+      "asks": [
+        {
+          "label": "asked for a sibling topic",
+          "n": 3,
+          "share": 0.03
+        }
+      ],
+      "objections": [
+        {
+          "label": "objected to cost",
+          "n": 2,
+          "share": 0.02
+        },
+        {
+          "label": "said it did not work",
+          "n": 1,
+          "share": 0.01
+        }
+      ],
+      "wants": [],
+      "top_liked": [
+        {
+          "likes": 66,
+          "text": "I just started posting videos a few weeks ago, and when someone liked, subscribed, and left a comment, I nearly cried. It wasn't perfect, bu"
+        },
+        {
+          "likes": 54,
+          "text": "You can see in this guy's eyes he knows what he's talking about"
+        }
+      ]
     }
   ],
   "thumbnails": {
     "topic": "shorts retention hook",
     "n": 12,
-    "face_rate": 0.83,
-    "avg_contrast": 0.207,
+    "face_rate": 0.75,
+    "avg_contrast": 0.234,
     "avg_busy": 1.67,
-    "reading": "face-led: people are the product; house colour is red (7/12 thumbnails)",
+    "reading": "face-led: people are the product; house colour is red (6/12 thumbnails)",
     "hue_families": [
       [
         "red",
-        7
+        6
       ],
       [
         "teal",
-        3
+        4
       ],
       [
         "green",
@@ -1453,14 +1537,14 @@
         "face": 0.003
       },
       {
+        "id": "WlRt8Ov4kBk",
+        "hex": "#976358",
+        "face": 0.17
+      },
+      {
         "id": "DHjR3HpA0PI",
         "hex": "#068808",
         "face": 0.258
-      },
-      {
-        "id": "dru9WO90e6g",
-        "hex": "#303d46",
-        "face": 0.025
       }
     ]
   }

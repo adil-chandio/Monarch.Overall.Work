@@ -1,18 +1,18 @@
 {
   "status": "ok",
   "n": 12,
-  "face_rate": 0.83,
-  "avg_contrast": 0.207,
+  "face_rate": 0.75,
+  "avg_contrast": 0.234,
   "avg_busy": 1.67,
-  "text_band_energy": 1.35,
+  "text_band_energy": 1.32,
   "hue_families": [
     [
       "red",
-      7
+      6
     ],
     [
       "teal",
-      3
+      4
     ],
     [
       "green",
@@ -25,11 +25,11 @@
       1
     ],
     [
-      "#068808",
+      "#976358",
       1
     ],
     [
-      "#303d46",
+      "#068808",
       1
     ],
     [
@@ -70,6 +70,30 @@
       "size": "maxresdefault",
       "w": 1280,
       "h": 720,
+      "face_share": 0.129,
+      "face_present": true,
+      "face_upper_half": 0.17,
+      "contrast": 0.227,
+      "brightness": 0.273,
+      "accent_share": 0.444,
+      "dominant": {
+        "hex": "#976358",
+        "share": 0.444,
+        "hue_deg": 7
+      },
+      "text_edge_energy": {
+        "upper": 0.72,
+        "lower": 0.45,
+        "centre": 1.13
+      },
+      "text_row_span": 28,
+      "busy": 0.85,
+      "id": "WlRt8Ov4kBk"
+    },
+    {
+      "size": "maxresdefault",
+      "w": 1280,
+      "h": 720,
       "face_share": 0.198,
       "face_present": true,
       "face_upper_half": 0.258,
@@ -89,30 +113,6 @@
       "text_row_span": 113,
       "busy": 4.1,
       "id": "DHjR3HpA0PI"
-    },
-    {
-      "size": "maxresdefault",
-      "w": 1280,
-      "h": 720,
-      "face_share": 0.013,
-      "face_present": true,
-      "face_upper_half": 0.025,
-      "contrast": 0.21,
-      "brightness": 0.205,
-      "accent_share": 0.446,
-      "dominant": {
-        "hex": "#303d46",
-        "share": 0.446,
-        "hue_deg": 202
-      },
-      "text_edge_energy": {
-        "upper": 0.32,
-        "lower": 0.21,
-        "centre": 0.7
-      },
-      "text_row_span": 27,
-      "busy": 0.52,
-      "id": "dru9WO90e6g"
     },
     {
       "size": "maxresdefault",
@@ -166,28 +166,28 @@
       "size": "maxresdefault",
       "w": 1280,
       "h": 720,
-      "face_share": 0.134,
+      "face_share": 0.013,
       "face_present": true,
-      "face_upper_half": 0.147,
-      "contrast": 0.212,
-      "brightness": 0.236,
-      "accent_share": 0.365,
+      "face_upper_half": 0.025,
+      "contrast": 0.21,
+      "brightness": 0.205,
+      "accent_share": 0.446,
       "dominant": {
-        "hex": "#9b695e",
-        "share": 0.365,
-        "hue_deg": 7
+        "hex": "#303d46",
+        "share": 0.446,
+        "hue_deg": 202
       },
       "text_edge_energy": {
-        "upper": 3.01,
-        "lower": 1.98,
-        "centre": 2.14
+        "upper": 0.32,
+        "lower": 0.21,
+        "centre": 0.7
       },
-      "text_row_span": 148,
-      "busy": 2.11,
-      "id": "-DKDlJ6_jpI"
+      "text_row_span": 27,
+      "busy": 0.52,
+      "id": "dru9WO90e6g"
     }
   ],
-  "reading": "face-led: people are the product; house colour is red (7/12 thumbnails)",
+  "reading": "face-led: people are the product; house colour is red (6/12 thumbnails)",
   "topic": "shorts retention hook",
   "taken_from": "newest measured report"
 }
