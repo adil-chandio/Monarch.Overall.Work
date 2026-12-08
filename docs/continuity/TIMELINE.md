@@ -436,3 +436,11 @@ Append-only ledger. Older events are preserved; newer checkpoints are appended b
 - Evidence level: `repo_evidence`
 - Details: Removed 131 tracked media/archive files plus generated analysis, review sheets, cache and showreel mattes from the Arena branch. Local working files preserved; main history unchanged.
 - Ref: `.gitignore`
+
+## `2026-12-08T11:25:30Z` · evt-20261208T112530Z · checkpoint
+
+- Title: Stop render workflows from recommitting generated media
+- Space: `ops`
+- Evidence level: `repo_evidence`
+- Details: Changed HyperFrames v3, v4 render, v4 checkpoint and reference forensics workflows to upload Actions artifacts with read-only contents permission instead of force-adding media and pushing commits.
+- Ref: `.github/workflows/hyperframes-v3.yml`

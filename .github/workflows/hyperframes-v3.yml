@@ -19,7 +19,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: hyperframes-v3-${{ github.ref_name }}
@@ -138,24 +138,17 @@ jobs:
         run: |
           python -m yt_intel style public/demo/viral-short-v3.mp4 | tee public/demo/v3-style.txt || true
 
-      - name: Publish the render back to the branch
-        run: |
-          rm -f public/demo/v3-silent.mp4 public/demo/v3-mux.mp4
-          git config user.name "monarch-hyperframes-bot"
-          git config user.email "workadilchandio@gmail.com"
-          git add -f public/demo/viral-short-v3.mp4 public/demo/v3-frames/*.png \
-                     public/demo/v3-loudness.txt public/demo/v3-style.txt 2>/dev/null || true
-          if git diff --cached --quiet; then
-            echo "no render changes to publish"
-            exit 0
-          fi
-          git commit -m "chore(v3): HyperFrames render of the YouTube-automation short [skip ci]"
-          for attempt in 1 2 3; do
-            git pull --rebase --autostash origin "${{ github.ref_name }}" || true
-            if git push origin "HEAD:${{ github.ref_name }}"; then exit 0; fi
-            sleep 5
-          done
-          echo "::error::could not publish the render"; exit 1
+      - name: Upload render artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hyperframes-v3-${{ github.run_id }}
+          if-no-files-found: warn
+          path: |
+            public/demo/viral-short-v3.mp4
+            public/demo/v3-frames/*.png
+            public/demo/v3-loudness.txt
+            public/demo/v3-style.txt
 
       - name: Job summary
         if: always()

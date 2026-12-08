@@ -2,8 +2,8 @@ name: Reference forensics
 
 # Why this exists: the authoring sandbox cannot reach drive.google.com (its egress
 # is limited to a handful of hosts), so the reference video is fetched and measured
-# on a runner that can. The dossier comes back as a committed artifact, so every
-# number below is reproducible by anyone with the link.
+# on a runner that can. The dossier comes back as a downloadable Actions artifact,
+# so generated media stays out of Git history.
 
 on:
   push:
@@ -22,7 +22,7 @@ on:
         required: false
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: ref-forensics
@@ -131,15 +131,12 @@ jobs:
           python3 tools/ref_shots.py "${REF_FILE}" --analysis "analysis/$NAME"
           ls -la "analysis/$NAME"
 
-      - name: Commit the dossier and the images
+      - name: Upload forensic dossier
         if: always()
-        run: |
-          git config user.name "MONARCH Forensics"
-          git config user.email "forensics@monarch.studio"
-          git add -f analysis/ || true
-          git commit -m "chore(analysis): forensic dossier for the reference video" || exit 0
-          for attempt in 1 2 3; do
-            git pull --rebase origin "${GITHUB_REF_NAME}" && \
-            git push origin "HEAD:${GITHUB_REF_NAME}" && break
-            sleep 5
-          done
+        uses: actions/upload-artifact@v4
+        with:
+          name: ref-forensics-${{ github.run_id }}
+          if-no-files-found: warn
+          path: |
+            analysis/**
+            !analysis/**/reference.mp4

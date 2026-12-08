@@ -23,7 +23,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 # The full render shares the apt lock with the checkpoint, but it must never hold it
 # ahead of one: the checkpoint is what gets approved, so if a checkpoint is waiting the
@@ -153,26 +153,17 @@ jobs:
           # the step failing is information, not a crash: keep the artifacts anyway
           exit 0
 
-      - name: Publish the render, the measurements and the diff
+      - name: Upload render, measurements and diff
         if: always()
-        run: |
-          rm -f public/demo/v4-silent.mp4 public/demo/v4-mux.mp4 public/demo/v4-mix.wav
-          git config user.name "monarch-forensics-bot"
-          git config user.email "forensics@monarch.studio"
-          git add -f public/demo/v4.mp4 public/demo/v4-loudness.txt \
-                     analysis/v4-build/*.png analysis/v4-build/*.json \
-                     analysis/v4-build/render.log \
-                     public/demo/v4-frames/f_00000.png public/demo/v4-frames/f_00350.png \
-                     docs/reference/REF-01-DIFF.md 2>/dev/null || true
-          if git diff --cached --quiet; then
-            echo "nothing to publish"
-            exit 0
-          fi
-          git commit -m "chore(v4): render, measurements and the numeric diff vs REF-01 [skip ci]"
-          for attempt in 1 2 3; do
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
-            if git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
-            sleep 5
-          done
-          echo "::error::could not publish the render"
-          exit 1
+        uses: actions/upload-artifact@v4
+        with:
+          name: v4-render-${{ github.run_id }}
+          if-no-files-found: warn
+          path: |
+            public/demo/v4.mp4
+            public/demo/v4-loudness.txt
+            public/demo/v4-diff.txt
+            analysis/v4-build/**
+            public/demo/v4-frames/f_00000.png
+            public/demo/v4-frames/f_00350.png
+            docs/reference/REF-01-DIFF.md

@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 # The checkpoint and the full render trigger on the same paths, so before this they
 # started together and raced for the apt lock: one job sat in "Install ffmpeg" for
@@ -115,12 +115,13 @@ jobs:
       - name: Check the checkpoint frames
         run: python3 tools/check_part.py --frames 210
 
-      - name: Publish the checkpoint
+      - name: Upload checkpoint artifacts
         if: always()
-        run: |
-          git config user.name "monarch-forensics-bot"
-          git config user.email "forensics@monarch.studio"
-          git add -f public/demo/v4-30-silent.mp4 public/demo/ref30.mp4 analysis/v4-build/render-part.log 2>/dev/null || true
-          git commit -m "checkpoint(v4): first 30 % for approval [skip ci]" || echo "nothing to commit"
-          git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
-          git push origin "HEAD:${GITHUB_REF_NAME}" || echo "push skipped"
+        uses: actions/upload-artifact@v4
+        with:
+          name: v4-checkpoint-${{ github.run_id }}
+          if-no-files-found: warn
+          path: |
+            public/demo/v4-30-silent.mp4
+            public/demo/ref30.mp4
+            analysis/v4-build/render-part.log

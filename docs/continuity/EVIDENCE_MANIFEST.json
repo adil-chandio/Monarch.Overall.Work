@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-08T11:21:29Z",
-  "head": "6536e669d4ad43a389e71c99b9f05f6b31428e53",
+  "generated_at": "2026-12-08T11:25:30Z",
+  "head": "8ea50cb4cee6fff063ad8591a1e9dc7b9532559c",
   "note": "Hashes cover evidence, raw chat sources, ledgers and operating contracts. Generated *.md summaries are intentionally excluded to avoid circular hashes.",
   "files": [
     {
@@ -97,7 +97,7 @@
     {
       "path": "docs/continuity/COVERAGE.json",
       "bytes": 4285,
-      "sha256": "da98f3891c15708680188d73e733c4c2a2cbc83a51a474adaddea6a64e85f8d8",
+      "sha256": "607ddb06e69880c51e98b6f5f4f31c34d1894424c183895604a737e9c916f902",
       "evidence_level": "state_ledger"
     },
     {
@@ -108,8 +108,8 @@
     },
     {
       "path": "docs/continuity/EVENTS.jsonl",
-      "bytes": 23390,
-      "sha256": "ff0f0fd466289d4bb181153c1d545e6c7572914b244f01c96d24a89e98eb202f",
+      "bytes": 23869,
+      "sha256": "04c6168c57feedbd7cde1bcf3f16ebb9f4015b3ea3d7425e7b767d92a0247737",
       "evidence_level": "state_ledger"
     },
     {
@@ -163,7 +163,7 @@
     {
       "path": "docs/continuity/STATE.json",
       "bytes": 11499,
-      "sha256": "76d52303eef8d0003da641b6eb775cfb75f954b7631f45c0b034bccaa94fb1a4",
+      "sha256": "10b730bcd53d437d60cf83bdf5d0b4276975c18ba2edde5f11b81c5181396543",
       "evidence_level": "state_ledger"
     },
     {

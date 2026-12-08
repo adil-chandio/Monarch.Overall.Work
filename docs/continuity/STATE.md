@@ -4,8 +4,8 @@
 - Branch: `arena/50e3a0ae-monarch-overall-work`
 - Head at capture: `e4f918baa9cb45cc3b7bf3a434cb1e91a8f18165`
 - Captured: `2026-11-08T15:32:32Z`
-- Updated: `2026-12-08T11:21:29Z`
-- Last event: `evt-20261208T112129Z`
+- Updated: `2026-12-08T11:25:30Z`
+- Last event: `evt-20261208T112530Z`
 
 ## Active channel
 ```json
