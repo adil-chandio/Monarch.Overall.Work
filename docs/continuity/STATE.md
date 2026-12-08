@@ -4,8 +4,8 @@
 - Branch: `arena/50e3a0ae-monarch-overall-work`
 - Head at capture: `e4f918baa9cb45cc3b7bf3a434cb1e91a8f18165`
 - Captured: `2026-11-08T15:32:32Z`
-- Updated: `2026-11-11T14:12:00Z`
-- Last event: `evt-20261111T141128Z`
+- Updated: `2026-12-08T11:21:29Z`
+- Last event: `evt-20261208T112129Z`
 
 ## Active channel
 ```json
@@ -70,16 +70,34 @@
 ## Parallel video task
 ```json
 {
-  "evidence_level": "gap",
-  "id": "monarch-cam-v6-intent",
-  "next_action": "Build a separate V6 package only after per-title rights verification, visible hook/list geometry, extracted scenes, renderer, QC contract, workflow, MP4 and run. V5 stays untouched.",
-  "rejected": [
-    "V4 “sirf text likh diya”",
-    "V5 “NAHI abhi bhi theek se nhi”"
+  "blocking_gaps": [
+    "No human review of the 3D cut (technical gates only)",
+    "Figure is a generic low-poly stand-in: no likeness, no facial rig, no cloth sim",
+    "The ten OSS repos in the brief (Pencil2D, Friction, FreeMoCap, Effekseer, Theatre.js, OpenToonz, OpenVDB, Natron, Synfig, SVG.js) are all GUI/GL tools and cannot run headless in this sandbox; none was used",
+    "No GPU: one sample per pixel, so no anti-aliasing, motion blur, depth of field or bounce light"
   ],
-  "space": "yt-automation",
-  "status": "unresolved_not_started",
-  "title": "Next-level full-motion raw funny-animal ranking Short (unchanged, not started)"
+  "branch_guardrail": "Always work on arena/50e3a0ae-monarch-overall-work; never switch, rename, or push another branch.",
+  "channel": "mafia-temple",
+  "current_step": "Delivered. Release temple-3d-20s carries monarch-temple-3d.mp4 (31,099,611 bytes), render_log.json and sound_log.json. The publish3d job in .github/workflows/mafia-temple-v8-qc.yml rendered it on a runner in five shot-aligned slices and all steps went green; a second, independent local build of the same code also passes qc/vfx3d/verify.py: 1280x720, 24 fps, 480 frames, 20.00 s, 0 duplicated frames, min frame diff 1.78, no black or blown-out second, -16.4 LUFS / -3.0 dBTP.",
+  "delivery": {
+    "asset": "https://github.com/adil-chandio/Monarch.Overall.Work/releases/download/temple-3d-20s/monarch-temple-3d.mp4",
+    "bytes": 31099611,
+    "release": "https://github.com/adil-chandio/Monarch.Overall.Work/releases/tag/temple-3d-20s",
+    "verified_locally": true,
+    "verified_on_runner": true
+  },
+  "evidence_level": "repo_evidence",
+  "id": "mafia-temple-3d-vfx-cut",
+  "next_action": "Owner reviews the 3D cut against the honest scope in production/mafia-temple/V8-3D-REPORT.md. If it is accepted, the next step is real anti-aliasing and a higher-resolution render on a GPU host, and a hand-modelled character instead of the low-poly stand-in. No further CPU-only passes are planned.",
+  "space": "monarch-studio",
+  "start_here": [
+    "production/mafia-temple/V8-3D-REPORT.md",
+    "production/mafia-temple/qc/vfx3d/film3d.py",
+    "production/mafia-temple/qc/vfx3d/render.py",
+    "production/mafia-temple/qc/vfx3d/verify.py"
+  ],
+  "status": "delivered",
+  "title": "Monarch night temple — 20 s 3D / VFX cut (ray-traced, no footage)"
 }
 ```
 
