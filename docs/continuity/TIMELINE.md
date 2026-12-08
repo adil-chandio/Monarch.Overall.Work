@@ -444,3 +444,11 @@ Append-only ledger. Older events are preserved; newer checkpoints are appended b
 - Evidence level: `repo_evidence`
 - Details: Changed HyperFrames v3, v4 render, v4 checkpoint and reference forensics workflows to upload Actions artifacts with read-only contents permission instead of force-adding media and pushing commits.
 - Ref: `.github/workflows/hyperframes-v3.yml`
+
+## `2026-12-08T13:44:34Z` · evt-20261208T134434Z · checkpoint
+
+- Title: Untrack remaining large binary assets from clean branch
+- Space: `ops`
+- Evidence level: `repo_evidence`
+- Details: Removed 57 tracked assets larger than 1 MiB from the Arena branch, including showreel PNGs, keyframes, screenshots, reference images and audio master. Local files preserved; branch tree reduced to 196.9 MB.
+- Ref: `.gitignore`

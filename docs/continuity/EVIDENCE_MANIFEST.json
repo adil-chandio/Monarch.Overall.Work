@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-08T11:25:30Z",
-  "head": "8ea50cb4cee6fff063ad8591a1e9dc7b9532559c",
+  "generated_at": "2026-12-08T13:44:34Z",
+  "head": "fa0fb01822c523553a23152d1c97896dc3882670",
   "note": "Hashes cover evidence, raw chat sources, ledgers and operating contracts. Generated *.md summaries are intentionally excluded to avoid circular hashes.",
   "files": [
     {
@@ -18,8 +18,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 4001,
-      "sha256": "dcfb2648e4e5718a1a52794d659bfc143ed0f0d9dc15dafadad92bcdf226b747",
+      "bytes": 4298,
+      "sha256": "1ca9447e55f9d6da76af382950a7f38ed67c7a447a27ae9bf56ab55ffd4a075d",
       "evidence_level": "archive_metadata"
     },
     {
@@ -97,7 +97,7 @@
     {
       "path": "docs/continuity/COVERAGE.json",
       "bytes": 4285,
-      "sha256": "607ddb06e69880c51e98b6f5f4f31c34d1894424c183895604a737e9c916f902",
+      "sha256": "33e1a7317cc55f3a430afe4dde5fb3d311cc8a71e7ca8228dbbd259a87d49c1e",
       "evidence_level": "state_ledger"
     },
     {
@@ -108,8 +108,8 @@
     },
     {
       "path": "docs/continuity/EVENTS.jsonl",
-      "bytes": 23869,
-      "sha256": "04c6168c57feedbd7cde1bcf3f16ebb9f4015b3ea3d7425e7b767d92a0247737",
+      "bytes": 24332,
+      "sha256": "a6c36935248259876feefcf8a172fb36b2e6fe679e5aff086c18862d5ad0b967",
       "evidence_level": "state_ledger"
     },
     {
@@ -163,7 +163,7 @@
     {
       "path": "docs/continuity/STATE.json",
       "bytes": 11499,
-      "sha256": "10b730bcd53d437d60cf83bdf5d0b4276975c18ba2edde5f11b81c5181396543",
+      "sha256": "ef8eb6175f4ba7d4728604f30b4137af12548e0ae10cf6245d6c416c581e6b73",
       "evidence_level": "state_ledger"
     },
     {

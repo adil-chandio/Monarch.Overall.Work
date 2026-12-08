@@ -15,6 +15,16 @@ __pycache__/
 *.zip
 *.enc
 
+# Large binary source/review assets stay local or in external storage
+showreel/**/assets/*.png
+showreel/**/assets/**/*.png
+production/**/keyframes/*.png
+gpu-engine/keyframes/
+docs/continuity/evidence/screenshots/
+docs/reference/*.png
+public/demo/v4-frames/
+public/showreel/audio_master_60fps.m4a
+
 
 # transient clone workspace for skill vendoring
 .harvest/
