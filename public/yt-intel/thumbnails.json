@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "n": 12,
-  "face_rate": 0.75,
-  "avg_contrast": 0.234,
-  "avg_busy": 1.67,
-  "text_band_energy": 1.32,
+  "face_rate": 0.83,
+  "avg_contrast": 0.262,
+  "avg_busy": 2.14,
+  "text_band_energy": 1.96,
   "hue_families": [
     [
       "red",
@@ -15,8 +15,12 @@
       4
     ],
     [
+      "amber",
+      1
+    ],
+    [
       "green",
-      2
+      1
     ]
   ],
   "top_hexes": [
@@ -33,11 +37,11 @@
       1
     ],
     [
-      "#5e562d",
+      "#a6695e",
       1
     ],
     [
-      "#455f71",
+      "#826d52",
       1
     ]
   ],
@@ -118,6 +122,54 @@
       "size": "maxresdefault",
       "w": 1280,
       "h": 720,
+      "face_share": 0.131,
+      "face_present": true,
+      "face_upper_half": 0.167,
+      "contrast": 0.385,
+      "brightness": 0.511,
+      "accent_share": 0.337,
+      "dominant": {
+        "hex": "#a6695e",
+        "share": 0.337,
+        "hue_deg": 7
+      },
+      "text_edge_energy": {
+        "upper": 3.24,
+        "lower": 2.64,
+        "centre": 3.53
+      },
+      "text_row_span": 102,
+      "busy": 2.96,
+      "id": "LkpPB39UhdQ"
+    },
+    {
+      "size": "maxresdefault",
+      "w": 1280,
+      "h": 720,
+      "face_share": 0.038,
+      "face_present": true,
+      "face_upper_half": 0.024,
+      "contrast": 0.146,
+      "brightness": 0.13,
+      "accent_share": 0.362,
+      "dominant": {
+        "hex": "#826d52",
+        "share": 0.362,
+        "hue_deg": 37
+      },
+      "text_edge_energy": {
+        "upper": 2.91,
+        "lower": 2.03,
+        "centre": 3.42
+      },
+      "text_row_span": 75,
+      "busy": 2.81,
+      "id": "KS4GuYap7gg"
+    },
+    {
+      "size": "maxresdefault",
+      "w": 1280,
+      "h": 720,
       "face_share": 0.067,
       "face_present": true,
       "face_upper_half": 0.109,
@@ -137,54 +189,6 @@
       "text_row_span": 66,
       "busy": 1.63,
       "id": "m8J7t1JXCLA"
-    },
-    {
-      "size": "maxresdefault",
-      "w": 1280,
-      "h": 720,
-      "face_share": 0.065,
-      "face_present": true,
-      "face_upper_half": 0.099,
-      "contrast": 0.154,
-      "brightness": 0.217,
-      "accent_share": 0.78,
-      "dominant": {
-        "hex": "#455f71",
-        "share": 0.78,
-        "hue_deg": 202
-      },
-      "text_edge_energy": {
-        "upper": 0.76,
-        "lower": 0.33,
-        "centre": 0.82
-      },
-      "text_row_span": 56,
-      "busy": 0.6,
-      "id": "mfvdXlE46ts"
-    },
-    {
-      "size": "maxresdefault",
-      "w": 1280,
-      "h": 720,
-      "face_share": 0.013,
-      "face_present": true,
-      "face_upper_half": 0.025,
-      "contrast": 0.21,
-      "brightness": 0.205,
-      "accent_share": 0.446,
-      "dominant": {
-        "hex": "#303d46",
-        "share": 0.446,
-        "hue_deg": 202
-      },
-      "text_edge_energy": {
-        "upper": 0.32,
-        "lower": 0.21,
-        "centre": 0.7
-      },
-      "text_row_span": 27,
-      "busy": 0.52,
-      "id": "dru9WO90e6g"
     }
   ],
   "reading": "face-led: people are the product; house colour is red (6/12 thumbnails)",
